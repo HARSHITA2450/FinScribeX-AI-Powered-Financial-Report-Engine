@@ -1,0 +1,5 @@
+Category,Amount_Actual,Amount_Budget,Currency
+Revenue,500000,480000,USD
+COGS,200000,190000,USD
+OpEx,150000,140000,USD
+Tax,30000,30000,USD

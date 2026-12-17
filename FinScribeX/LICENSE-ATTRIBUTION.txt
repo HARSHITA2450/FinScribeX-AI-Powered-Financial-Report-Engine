@@ -1,0 +1,10 @@
+FinScribeX implementation created for the user's financial-reporting project.
+
+The supplied Equity Research Agent ZIP was inspected as a reference for project
+organization, local FastAPI operation, LangGraph orchestration concepts, and
+report-download workflow. This FinScribeX implementation was written as a
+separate CSV-based financial reporting application; it does not copy the
+Equity Research Agent's stock-analysis nodes, data fetcher, or report templates.
+
+If any source code from the Equity Research Agent is copied into this project,
+retain the upstream LICENSE and comply with its terms and attribution notices.

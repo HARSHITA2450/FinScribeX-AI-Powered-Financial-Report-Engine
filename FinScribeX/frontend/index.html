@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FinScribeX | Financial Report Engine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="brand">FinScribeX</div><div class="tag">AI-POWERED FINANCIAL REPORT ENGINE</div></header>
+    <section class="hero"><p class="eyebrow">AUTOMATED FINANCIAL INTELLIGENCE</p><h1>From financial data<br>to executive-ready reports.</h1><p class="muted">Upload a budget-versus-actual CSV. FinScribeX coordinates specialist agents to analyse the numbers, draft an executive summary and verify the calculations.</p></section>
+    <section class="panel">
+      <h2>Generate a report</h2>
+      <form id="reportForm">
+        <div class="grid"><label>Region<input name="region" value="EMEA" required></label><label>Reporting period<input name="period" value="Q4 2026" required></label></div>
+        <label class="upload">Financial CSV<input type="file" name="file" id="file" accept=".csv" required><span id="fileName">Choose a CSV file</span></label>
+        <p class="hint">Required columns: Category, Amount_Actual, Amount_Budget. Currency is optional.</p>
+        <button id="submitBtn" type="submit">Run multi-agent analysis</button>
+      </form>
+      <div id="status" class="status" aria-live="polite"></div>
+    </section>
+    <section id="results" class="panel hidden">
+      <div class="result-head"><h2>Report results</h2><a id="download" class="download" href="#">Download PowerPoint ↗</a></div>
+      <div id="kpis" class="kpis"></div>
+      <h3>Executive summary</h3><p id="narrative" class="narrative"></p>
+      <h3>Variance details</h3><div class="table-wrap"><table><thead><tr><th>Category</th><th>Actual</th><th>Budget</th><th>Variance</th><th>Variance %</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <h3>Agent execution log</h3><ol id="logs" class="logs"></ol>
+      <div id="review" class="review"></div>
+    </section>
+    <footer>FinScribeX · Financial calculations are deterministic; AI-generated narrative is based on the uploaded dataset.</footer>
+  </main>
+  <script src="app.js"></script>
+</body></html>
